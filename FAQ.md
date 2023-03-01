@@ -8,10 +8,10 @@ You can replace the mokapot with [percolator](http://percolator.ms/).
    ./percolator --weights andromeda_weights.csv -Y \
 	--testFDR 0.01 \
 	--trainFDR 0.01 \
-	--results-psms andromeda_target.psms \
-	--decoy-results-psms andromeda_decoy.psms \
-	--results-peptides andromeda_target.peptides \
-	--decoy-results-peptides andromeda_decoy.peptides \
+	--results-psms andromeda.mokapot.psms.txt \
+	--decoy-results-psms andromeda.mokapot.decoys.psms.txt \
+	--results-peptides andromeda.mokapot.peptides.txt \
+	--decoy-results-peptides andromeda.mokapot.decoys.peptides.txt \
 	--subset-max-train 10000000 \
 	andromeda.tab 2> andromeda.log
    ```
