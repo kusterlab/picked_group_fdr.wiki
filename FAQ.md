@@ -15,3 +15,17 @@ You can replace the mokapot with [percolator](http://percolator.ms/).
 	--subset-max-train 10000000 \
 	andromeda.tab 2> andromeda.log
    ```
+
+### Can I use a custom mapping of peptides to proteins?
+
+Yes, you can specify a mapping file with the `--peptide_protein_map <mapping_file>` flag. This is a tab separated file without a header row containing peptide sequences (without modifications) in the first column and a semicolon separated list of protein identifiers in the second column. Note that this file should also contain a mapping of peptides for the decoy proteins.
+
+Here is an example file:
+```
+GQEGIR  Q6ZSK4
+VSSLQGDFPPGGFWALSNDSALSLPPLSLPHPHPLR    Q6ZSK4
+PLTSCYHK        REV__Q6ZSK4
+PYFCTQFVSAAPHLPPHLGQTFENVGLGPR  REV__Q6ZSK4
+MTSGATR Q9Y263;E5RIM3
+GLVCCAYPPGAFVSVSR       Q9Y263;H0YAU9;E5RIM3
+```
